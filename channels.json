@@ -38,7 +38,7 @@
   {
     "name": "Now Tv",
     "logo": "https://images.icon-icons.com/3913/PNG/512/now_logo_icon_248351.png",
-    "url": "https://cdn505.canlitvme.com/foxtv.m3u8?tkn=-RSgES7a8EFiJmWTnZoL8A&tms=1774200386&hst=tv.canlitvme.com&ip=2a00:1d36:c444:fb00:3f4d:c963:a390:79d2&utkn=67d23aba89eca333531e48b7a9e6456b&ch=nowtvcanlihd",
+    "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
     "category": "Ulusal"
   },
   {
@@ -91,9 +91,57 @@
     "category": "Spor"
   },
   {
+    "name": "BeinSports 1 HD",
+    "logo": "https://media04.ligtv.com.tr/img/news/2020/6/12/super-lig-heyecani-bein-sports-haberde/748_416/beIN.jpg",
+    "url": "https://ds.s4r1tss2e06500.help//beyin1/tracks-v1a1/mono.m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "BeinSports 2 HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_bein_sports_2.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",
+    "url": "https://ds.s4r1tss2e06500.help//b2/tracks-v1a1/mono.m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "BeinSports 3 HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Logo_bein_sports_3.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",
+    "url": "https://ds.s4r1tss2e06500.help//b3/tracks-v1a1/mono.m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "BeinSports 4 HD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Logo_bein_sports_4.png/1280px-Logo_bein_sports_4.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "https://ds.s4r1tss2e06500.help//b4/tracks-v1a1/mono.m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "BeinSports 5 HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/41/BeIN_Sports_logo_%282017%29.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",
+    "url": "https://ds.s4r1tss2e06500.help//b5/tracks-v1a1/mono.m3u8",
+    "category": "Spor"
+  },
+  {
     "name": "Ssport HD",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/S_Sport_Plus_Logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",
-    "url": "https://jsistem60r.online/ssporthd/main.m3u8?_t=1797526555177",
+    "url": "https://ds.s4r1tss2e06500.help//ss/tracks-v1a1/mono.m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "Ssport 2 HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/S_Sport_Plus_Logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",
+    "url": "https://ds.s4r1tss2e06500.help//ss2/tracks-v1a1/mono.m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "Bein Sport Max 1 HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/5/50/Logo_bein_sports_max_1.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",
+    "url": "https://ds.s4r1tss2e06500.help//bm1/tracks-v1a1/mono.m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "Bein Sport Max 2 HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Logo_bein_sports_max_2.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",
+    "url": "https://ds.s4r1tss2e06500.help//bm2/tracks-v1a1/mono.m3u8",
     "category": "Spor"
   },
   {
