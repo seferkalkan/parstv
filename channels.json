@@ -79,9 +79,15 @@
     "category": "Ulusal"
   },
   {
+    "name": "Tv 360",
+    "logo": "https://www.turkmedya.com.tr/assets/img/source/jpg/tv360.jpg?v=1115",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=691454&extension=m3u8",
+    "category": "Ulusal"
+  },
+  {
     "name": "Cnbc-e",
     "logo": "https://img.cnbce.com/2/1280/720/dist/images/default.png",
-    "url": "https://cnbc-e.daioncdn.net/cnbc-e/cnbc-e_720p.m3u8?e=1773548946&st=JN4OQx5EjRYSQXqnwpVVew&sid=88tzjcp7gos1&app=3a3f6622-1025-4b00-af19-6df611ff07d3&ce=2",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675934&extension=m3u8",
     "category": "Ulusal"
   },
   {
@@ -92,13 +98,13 @@
   },
   {
     "name": "TRT SPOR YILDIZ",
-    "logo": "https://vectorseek.com/wp-content/uploads/2025/12/TRT-Spor-Yildiz-Logo-PNG-SVG-Vector.png",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/1920px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "url": "https://trt.daioncdn.net/trtspor-yildiz/master_1440p.m3u8?platform=trtspor&sid=82eotj5sdcwi&app=6d14425d-4281-477b-8b74-49c40e4aa8b8&ce=2",
     "category": "Spor"
   },
   {
     "name": "BeinSports 1 HD",
-    "logo": "https://media04.ligtv.com.tr/img/news/2020/6/12/super-lig-heyecani-bein-sports-haberde/748_416/beIN.jpg",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Logo_bein_sports_1.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
     "url": "https://ds.s4r1tss2e06500.help//beyin1/tracks-v1a1/mono.m3u8",
     "category": "Spor"
   },
@@ -152,8 +158,8 @@
   },
   {
     "name": "BeinSports Haber",
-    "logo": "https://media04.ligtv.com.tr/img/news/2020/6/12/super-lig-heyecani-bein-sports-haberde/748_416/beIN.jpg",
-    "url": "https://cdn508.canlitv.me/beinsporthaber.m3u8?tkn=gEZOmzBd1FAq_Z2lYQb29Q&tms=1773528013&hst=www.canlitv.me&ip=188.3.7.9&utkn=25e4a3186076eb44495d29c8082441ec&ch=beinsportshaber-hd",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/41/BeIN_Sports_logo_%282017%29.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797560806/ei/hkUka8rlG8qNv_IPrsXbgAU/ip/2a02:e0:6b0d:d500:5090:3340:8235:6295/id/i7UpPgxfZZ8.2/itag/270/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-u0g3jxaa-5q5s.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/3600/manifest_duration/3600/bui/AZIlyCh8t3euGC-mk3jMFc4BmTHfs1j6zeh36a55qExMaYzsxQ58pK0U9Ot8xKZIM9BLAno4cPEdwUua/spc/nfZ8ZrTumSND-0ccCrJUj7Y6Eaf7Z4vFznC1oF_ofYxqWNxNLwattesh0_6U/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1174750/met/1797539207,/mh/FN/mm/44/mn/sn-u0g3jxaa-5q5s/ms/lva/mv/m/mvi/1/pl/40/rms/lva,lva/dover/13/pacing/0/epbp/1/short_key/1/keepalive/yes/fexp/51565115/mt/1797538856/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgovp,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAJTOYbwhyYWbCs6d8NB2BBtqKrEWF6fTN4Lpt2cesYScAiEAm49WqSUFCFkSpcxC24sqWlt6Lc_qtKd6iuNHYPQoFLM%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAI0Y9uaNcDhRoq2_E37KpkHRq3pWrRaRG-bbyj1zKC9BAiAKEV-zmRHICtzcjgUFtVn9utSkem5ctU4TZvE3nrcogQ%3D%3D/playlist/index.m3u8",
     "category": "Spor"
   },
   {
@@ -176,7 +182,7 @@
   },
   {
     "name": "TRT Çocuk",
-    "logo": "https://image.hurimg.com/i/hurriyet/90/0x0/617fc3aa4e3fe11174c0e47f.jpg",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/1280px-TRT_%C3%87ocuk_logo_%282021%29.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
     "category": "Çocuk"
   },
@@ -188,8 +194,20 @@
   },
   {
     "name": "TRT Belgesel",
-    "logo": "https://i.ytimg.com/vi/UjaBPDCry1M/maxresdefault.jpg",
+    "logo": "hhttps://upload.wikimedia.org/wikipedia/commons/b/ba/TRT_Belgesel_kurumsal_logo_%282015-2019%29.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
     "url": "https://tv-trtbelgesel.medya.trt.com.tr/master_1440.m3u8",
+    "category": "Belgesel"
+  },
+  {
+    "name": "NATIONAL GEOGRAPHIC WILD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Nat_Geo_Wild_logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=676712&extension=m3u8",
+    "category": "Belgesel"
+  },
+  {
+    "name": "NATIONAL GEOGRAPHIC",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/National-Geographic-Logo.svg/500px-National-Geographic-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150107121724",
+    "url": "hhttp://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=676710&extension=m3u8",
     "category": "Belgesel"
   },
   {
@@ -212,7 +230,7 @@
   },
   {
     "name": "Haber Türk",
-    "logo": "https://images.seeklogo.com/logo-png/30/1/haberturk-tv-ve-gazete-logo-png_seeklogo-307034.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/78/Haberturk_logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
     "url": "https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8?sid=88tsqvki5joz&app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3",
     "category": "Haber"
   },
@@ -224,8 +242,8 @@
   },
   {
     "name": "CNN Türk",
-    "logo": "https://cdn.mediacat.com/uploads/archive/50369.jpg",
-    "url": "https://live.duhnet.tv//S2/HLS_LIVE/cnnturknp/track_4_1000/playlist.m3u8?&live=true&app=com.cnnturk&st=Xa1Bm2aAWS8U9EX0cAyctw&e=1773519854",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/1280px-CNN_T%C3%BCrk_logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675942&extension=m3u8",
     "category": "Haber"
   },
   {
@@ -245,6 +263,12 @@
     "logo": "https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20170107140002",
     "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675922&extension=m3u8",
     "category": "Haber"
+  },
+  {
+    "name": "Teve 2",
+    "logo": "https://upload.wikimedia.org/wikipedia/tr/a/ae/Tv2_logo_%282026%29.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20260119205902",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=94084&extension=m3u8",
+    "category": "Ulusal"
   },
   {
     "name": "Kanal 24",
@@ -267,25 +291,19 @@
   {
     "name": "Ulusal Kanal",
     "logo": "https://img.aydinlik.com.tr/rcman/Cw1280h720q95gc/file/aydinlik-bucket/2021/2/26/6a8332b3-2732-4e5c-a938-395a9acc57e8.jpg",
-    "url": "https://cdn900.canlitv.me/ulusal.m3u8?tkn=Y2EioW505SENIux3zSxblw&tms=1773525081&hst=www.canlitv.me&ip=188.3.7.9&utkn=25e4a3186076eb44495d29c8082441ec&ch=ulusalkanal",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675904&extension=m3u8",
     "category": "Haber"
   },
   {
     "name": "Ekotürk Tv",
     "logo": "https://images.seeklogo.com/logo-png/61/1/ekoturk-logo-png_seeklogo-611924.png",
-    "url": "https://cdn507.canlitv.me/ekoturktv.m3u8?tkn=3EGPNI9yqPYLHcKslFHFFw&tms=1773525202&hst=www.canlitv.me&ip=188.3.7.9&utkn=25e4a3186076eb44495d29c8082441ec&ch=ekoturktv",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675906&extension=m3u8",
     "category": "Haber"
   },
   {
-    "name": "Tv 360",
-    "logo": "https://www.turkmedya.com.tr/assets/img/source/jpg/tv360.jpg?v=1115",
-    "url": "https://turkmedya-live.ercdn.net/tv360/tv360_1080p.m3u8",
-    "category": "Ulusal"
-  },
-  {
     "name": "Bengütürk Tv",
-    "logo": "https://cdn.brandfetch.io/idzAV3pzfL/theme/dark/logo.svg?c=1bxid64Mup7aczewSAYMX&t=1770211220715",
-    "url": "https://cdn503.canlitv.me/benguturktv.m3u8?tkn=A0_xJY9tT40YYr5OaYO80w&tms=1773525559&hst=www.canlitv.me&ip=188.3.7.9&utkn=25e4a3186076eb44495d29c8082441ec&ch=benguturktv",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Beng%C3%BCt%C3%BCrk_TV.png/1920px-Beng%C3%BCt%C3%BCrk_TV.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210612192042",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675908&extension=m3u8",
     "category": "Haber"
   },
   {
@@ -320,7 +338,7 @@
   },
   {
     "name": "Bloomberg HT",
-    "logo": "https://logowik.com/content/uploads/images/bloomberg-ht7836.jpg",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bloomberg_HT_logo.svg/960px-Bloomberg_HT_logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "url": "https://ciner.daioncdn.net/bloomberght/bloomberght_720p.m3u8?ex=1649424566&st=4Y790MeXScF5LDOhVNykUQ&tv=1&sid=88tsxlg4jkb6&app=201b9556-b11c-4d92-b264-f21fd24e9aaf&ce=3",
     "category": "Ekonomi"
   },
