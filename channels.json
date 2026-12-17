@@ -8,7 +8,7 @@
   {
     "name": "Atv",
     "logo": "https://images.seeklogo.com/logo-png/1/2/atv-logo-png_seeklogo-13363.png",
-    "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8",
+    "url": "http://176.65.153.66:6001/play/a01r/index.m3u8",
     "category": "Ulusal"
   },
   {
@@ -37,8 +37,8 @@
   },
   {
     "name": "Now Tv",
-    "logo": "https://images.icon-icons.com/3913/PNG/512/now_logo_icon_248351.png",
-    "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/NOW_TV_%28Turkey%29_wordmark-red.svg/3840px-NOW_TV_%28Turkey%29_wordmark-red.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://176.65.153.35:6002/play/a016/index.m3u8",
     "category": "Ulusal"
   },
   {
@@ -62,7 +62,7 @@
   },
   {
     "name": "A2",
-    "logo": "https://iaatv.tmgrup.com.tr/65837c/820/547/0/0/600/400?u=https://iatv.tmgrup.com.tr/2022/05/13/unutulmaz-diziler-a2de-a2-full-hd-izle-a2-canli-yayin-kesintisiz-izle-a2-yayin-akisi-ile-en-sevdigin-dizilere-1652464889414.jpg",
+    "logo": "https://upload.wikimedia.org/wikipedia/tr/e/e8/A2_logosu.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",
     "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8",
     "category": "Ulusal"
   },
