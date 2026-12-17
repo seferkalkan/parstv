@@ -262,7 +262,7 @@
     "name": "A Para",
     "logo": "https://iahbr.tmgrup.com.tr/site/v2/i/aPara_1200x630.png",
     "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675898&extension=m3u8",
-    "category": "Haber"
+    "category": "Ekonomi"
   },
   {
     "name": "Teve 2",
@@ -325,27 +325,123 @@
     "category": "Haber"
   },
   {
-    "name": "Sözcü Tv",
-    "logo": "https://www.anten.de/wp-content/uploads/2023/03/sozcutv.jpg",
-    "url": "https://cdn900.canlitv.me/sozcutv.m3u8?tkn=54izHsMptBBHkhmwFUL2ZA&tms=1773523827&hst=www.canlitv.me&ip=188.3.7.9&utkn=25e4a3186076eb44495d29c8082441ec&ch=sozcutvcanli-hd",
-    "category": "Haber"
-  },
-  {
-    "name": "Halk Tv",
-    "logo": "https://medyagunlugu.com/wp-content/uploads/2022/10/72541.png",
-    "url": "https://halktv.daioncdn.net/halktv/halktv_720p.m3u8?sid=88tugpvdwicq&app=c86957d3-74a7-44da-9ad2-dc358c769609&ce=3",
-    "category": "Haber"
-  },
-  {
     "name": "Bloomberg HT",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bloomberg_HT_logo.svg/960px-Bloomberg_HT_logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "url": "https://ciner.daioncdn.net/bloomberght/bloomberght_720p.m3u8?ex=1649424566&st=4Y790MeXScF5LDOhVNykUQ&tv=1&sid=88tsxlg4jkb6&app=201b9556-b11c-4d92-b264-f21fd24e9aaf&ce=3",
     "category": "Ekonomi"
   },
   {
-    "name": "Dream TV",
-    "logo": "https://images.seeklogo.com/logo-png/4/2/dream-tv-logo-png_seeklogo-43662.png",
-    "url": "https://dyg-live.daioncdn.net/dreamtv/dreamtv.m3u8",
-    "category": "Müzik"
-  }
+    "name": "TABii SPOR 1 HD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tabii_logo.svg/3840px-Tabii_logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=1101858&extension=m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "TABii SPOR 2 HD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tabii_logo.svg/3840px-Tabii_logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=1101857&extension=m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "TABii SPOR 3 HD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tabii_logo.svg/3840px-Tabii_logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=1101855&extension=m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "TABii SPOR 4 HD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tabii_logo.svg/3840px-Tabii_logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=1101853&extension=m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "TABii SPOR 5 HD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tabii_logo.svg/3840px-Tabii_logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=1101851&extension=m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "TABii SPOR 6 HD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tabii_logo.svg/3840px-Tabii_logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=1101849&extension=m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "TABii SPOR 7 HD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tabii_logo.svg/3840px-Tabii_logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=1101847&extension=m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "TABii SPOR 8 HD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tabii_logo.svg/3840px-Tabii_logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=1101845&extension=m3u8",
+    "category": "Spor"
+  },
+  {
+    "name": "Sinema Tv",
+    "logo": "https://sinematv.com.tr/content/logo/SINEMATV-GRI.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571895&extension=m3u8",
+    "category": "Ulusal"
+  },
+  {
+    "name": "Sinema 2 Tv",
+    "logo": "https://www.tvyayinakisi.com/wp-content/uploads/2020/05/sinema-2-tv.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571893&extension=m3u8",
+    "category": "Ulusal"
+  },
+  {
+    "name": "Sinema Yerli Tv",
+    "logo": "https://yerli.sinematv.com.tr/content/logo/SINEMATV-YERLI-GRI.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571895&extension=m3u8",
+    "category": "Ulusal"
+  },
+  {
+    "name": "Sinema Yerli 2 Tv",
+    "logo": "https://yerli.sinematv.com.tr/content/logo/SINEMATV-YERLI-GRI.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571889&extension=m3u8",
+    "category": "Ulusal"
+  },
+  {
+    "name": "Sinema Aile Tv",
+    "logo": "https://aile2.sinematv.com.tr/content/logo/SINEMATV-AILE-2.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571887&extension=m3u8",
+    "category": "Ulusal"
+  },
+  {
+    "name": "Sinema Aile 2 Tv",
+    "logo": "https://aile2.sinematv.com.tr/content/logo/SINEMATV-AILE-2.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571885&extension=m3u8",
+    "category": "Ulusal"
+  },
+  {
+    "name": "Sinema Aksiyon Tv",
+    "logo": "https://aksiyon.sinematv.com.tr/content/logo/SINEMATV-AKSIYON-GRI.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571883&extension=m3u8",
+    "category": "Ulusal"
+  },
+  {
+    "name": "Sinema Aksiyon 2 Tv",
+    "logo": "https://aksiyon.sinematv.com.tr/content/logo/SINEMATV-AKSIYON-GRI.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571881&extension=m3u8",
+    "category": "Ulusal"
+  },
+  {
+    "name": "Sinema Tv",
+    "logo": "https://sinematv.com.tr/content/logo/SINEMATV-GRI.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571895&extension=m3u8",
+    "category": "Ulusal"
+  },
+  {
+    "name": "Sinema Tv",
+    "logo": "https://sinematv.com.tr/content/logo/SINEMATV-GRI.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571895&extension=m3u8",
+    "category": "Ulusal"
+  },
+  {
+    "name": "Sinema Tv",
+    "logo": "https://sinematv.com.tr/content/logo/SINEMATV-GRI.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571895&extension=m3u8",
+    "category": "Ulusal"
+  },
 ]
