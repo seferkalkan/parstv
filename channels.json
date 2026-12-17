@@ -127,13 +127,13 @@
     "category": "Spor"
   },
   {
-    "name": "Ssport HD",
+    "name": "S Sport HD",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/S_Sport_Plus_Logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",
     "url": "https://ds.s4r1tss2e06500.help//ss/tracks-v1a1/mono.m3u8",
     "category": "Spor"
   },
   {
-    "name": "Ssport 2 HD",
+    "name": "S Sport 2 HD",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/S_Sport_Plus_Logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",
     "url": "https://ds.s4r1tss2e06500.help//ss2/tracks-v1a1/mono.m3u8",
     "category": "Spor"
@@ -158,8 +158,8 @@
   },
   {
     "name": "A Spor",
-    "logo": "https://iaspr.tmgrup.com.tr/site/v3/i/livetv-player.jpg",
-    "url": "https://cdn504.canlitvme.com/aspor.m3u8?tkn=622ABQSlkIau8aieCGc46w&tms=1774200640&hst=tv.canlitvme.com&ip=2a00:1d36:c444:fb00:3f4d:c963:a390:79d2&utkn=67d23aba89eca333531e48b7a9e6456b&ch=asporcanli",
+    "logo": "https://upload.wikimedia.org/wikipedia/tr/e/e9/A_Spor_logosu.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20140920094553",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=328902&extension=m3u8",
     "category": "Spor"
   },
   {
@@ -170,7 +170,7 @@
   },
   {
     "name": "TRT HABER",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkFtoEatlnMDMMYZB4O23l2Qmd-qHUEUOX2OhEuwEo&s=10",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/TRT_Haber_logosu_%282013-2020%29.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
     "url": "https://tv-trthaber.medya.trt.com.tr/master_1440.m3u8",
     "category": "Haber"
   },
@@ -206,7 +206,7 @@
   },
   {
     "name": "NTV",
-    "logo": "https://w7.pngwing.com/pngs/548/607/png-transparent-ntv-hd-logo.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b5/NTV_logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
     "url": "https://dogus.daioncdn.net/ntv/ntv_1080p.m3u8?token=e8c0dec16bf84c8cc187224d13811c0e705fd2c58b25d7ee&sid=88tskxn8ewpp&app=c68bddbe-3dbf-49f7-892a-93de5ae37f1f&ce=3",
     "category": "Haber"
   },
@@ -242,8 +242,8 @@
   },
   {
     "name": "Tele1",
-    "logo": "https://cdn.brandfetch.io/id18gcXrKw/theme/dark/logo.svg?c=1bxid64Mup7aczewSAYMX&t=1767993510015",
-    "url": "https://tele1-live.ercdn.net/tele1/tele1_1080p.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20170107140002",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675922&extension=m3u8",
     "category": "Haber"
   },
   {
@@ -260,8 +260,8 @@
   },
   {
     "name": "TV100",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvjawlIpmokwq7WiSffsVaPy59w5-J-OEPFg&s",
-    "url": "https://tv100.daioncdn.net/tv100/tv100_1080p.m3u8?&sid=88tvziy37e0q&app=356e7599-d81d-4357-935a-355a1ad9846e&ce=2",
+    "logo": "https://upload.wikimedia.org/wikipedia/tr/0/0f/TV100_logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20191010105720",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675930&extension=m3u8",
     "category": "Haber"
   },
   {
