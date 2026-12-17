@@ -158,7 +158,7 @@
   },
   {
     "name": "BeinSports Haber",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/41/BeIN_Sports_logo_%282017%29.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Bein_sport_logo.png/1920px-Bein_sport_logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797560806/ei/hkUka8rlG8qNv_IPrsXbgAU/ip/2a02:e0:6b0d:d500:5090:3340:8235:6295/id/i7UpPgxfZZ8.2/itag/270/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-u0g3jxaa-5q5s.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/3600/manifest_duration/3600/bui/AZIlyCh8t3euGC-mk3jMFc4BmTHfs1j6zeh36a55qExMaYzsxQ58pK0U9Ot8xKZIM9BLAno4cPEdwUua/spc/nfZ8ZrTumSND-0ccCrJUj7Y6Eaf7Z4vFznC1oF_ofYxqWNxNLwattesh0_6U/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1174750/met/1797539207,/mh/FN/mm/44/mn/sn-u0g3jxaa-5q5s/ms/lva/mv/m/mvi/1/pl/40/rms/lva,lva/dover/13/pacing/0/epbp/1/short_key/1/keepalive/yes/fexp/51565115/mt/1797538856/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgovp,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAJTOYbwhyYWbCs6d8NB2BBtqKrEWF6fTN4Lpt2cesYScAiEAm49WqSUFCFkSpcxC24sqWlt6Lc_qtKd6iuNHYPQoFLM%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAI0Y9uaNcDhRoq2_E37KpkHRq3pWrRaRG-bbyj1zKC9BAiAKEV-zmRHICtzcjgUFtVn9utSkem5ctU4TZvE3nrcogQ%3D%3D/playlist/index.m3u8",
     "category": "Spor"
   },
@@ -194,7 +194,7 @@
   },
   {
     "name": "TRT Belgesel",
-    "logo": "hhttps://upload.wikimedia.org/wikipedia/commons/b/ba/TRT_Belgesel_kurumsal_logo_%282015-2019%29.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/ba/TRT_Belgesel_kurumsal_logo_%282015-2019%29.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
     "url": "https://tv-trtbelgesel.medya.trt.com.tr/master_1440.m3u8",
     "category": "Belgesel"
   },
@@ -259,21 +259,21 @@
     "category": "Haber"
   },
   {
-    "name": "Tele1",
-    "logo": "https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20170107140002",
-    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675922&extension=m3u8",
+    "name": "A Para",
+    "logo": "https://iahbr.tmgrup.com.tr/site/v2/i/aPara_1200x630.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675898&extension=m3u8",
     "category": "Haber"
   },
   {
     "name": "Teve 2",
-    "logo": "https://upload.wikimedia.org/wikipedia/tr/a/ae/Tv2_logo_%282026%29.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20260119205902",
+    "logo": "https://upload.wikimedia.org/wikipedia/tr/a/a4/Tv2_logosu.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20140923174409",
     "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=94084&extension=m3u8",
     "category": "Ulusal"
   },
   {
     "name": "Kanal 24",
     "logo": "https://www.turkmedya.com.tr/assets/img/logo/logo_24tv.png",
-    "url": "https://turkmedya-live.ercdn.net/tv24/tv24_1080p.m3u8",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675924&extension=m3u8",
     "category": "Haber"
   },
   {
@@ -309,19 +309,19 @@
   {
     "name": "Ülke Tv",
     "logo": "https://store.donanimhaber.com/12/63/e6/1263e6ae4bbf3a3e362f6b5100cc5d21.jpg",
-    "url": "https://cdn508.canlitv.me/ulketv.m3u8?tkn=V1ZemsP4ie254NWHIppDLQ&tms=1773525773&hst=www.canlitv.me&ip=188.3.7.9&utkn=25e4a3186076eb44495d29c8082441ec&ch=ulke-tv-canli-hd",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675916&extension=m3u8",
     "category": "Haber"
   },
   {
     "name": "TVNET",
     "logo": "https://www.albayrak.com.tr/en/wp-content/uploads/2022/09/tvnet.jpg",
-    "url": "https://mn-nl.mncdn.com/tvnet/tvnet/chunklist.m3u8",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675902&extension=m3u8",
     "category": "Haber"
   },
   {
     "name": "Akit Tv",
     "logo": "https://www.tvyayinakisi.com/wp-content/uploads/2020/05/akit-tv-logo.png",
-    "url": "https://akittv-live.ercdn.net/akittv/akittv_720p.m3u8 ",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=675926&extension=m3u8",
     "category": "Haber"
   },
   {
