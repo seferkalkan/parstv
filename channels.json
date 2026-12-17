@@ -211,6 +211,18 @@
     "category": "Belgesel"
   },
   {
+    "name": "Viasat History",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Viasat_History-logo.svg/960px-Viasat_History-logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=676700&extension=m3u8",
+    "category": "Belgesel"
+  },
+  {
+    "name": "BBC Earth",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=676694&extension=m3u8",
+    "category": "Belgesel"
+  },
+  {
     "name": "TRT 2",
     "logo": "https://pbs.twimg.com/media/DzEsNo1WoAAjE2N.png",
     "url": "https://tv-trt2.medya.trt.com.tr/master_1440.m3u8",
@@ -393,7 +405,7 @@
   {
     "name": "Sinema Yerli Tv",
     "logo": "https://yerli.sinematv.com.tr/content/logo/SINEMATV-YERLI-GRI.png",
-    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571895&extension=m3u8",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571891&extension=m3u8",
     "category": "Ulusal"
   },
   {
@@ -427,21 +439,27 @@
     "category": "Ulusal"
   },
   {
-    "name": "Sinema Tv",
-    "logo": "https://sinematv.com.tr/content/logo/SINEMATV-GRI.png",
-    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571895&extension=m3u8",
+    "name": "Sinema Komedi Tv",
+    "logo": "https://komedi.sinematv.com.tr/content/logo/SINEMATV-KOMEDI.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571879&extension=m3u8",
     "category": "Ulusal"
   },
   {
-    "name": "Sinema Tv",
-    "logo": "https://sinematv.com.tr/content/logo/SINEMATV-GRI.png",
-    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571895&extension=m3u8",
+    "name": "Sinema Komedi 2 Tv",
+    "logo": "https://komedi.sinematv.com.tr/content/logo/SINEMATV-KOMEDI.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571877&extension=m3u8",
     "category": "Ulusal"
   },
   {
-    "name": "Sinema Tv",
-    "logo": "https://sinematv.com.tr/content/logo/SINEMATV-GRI.png",
-    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571895&extension=m3u8",
+    "name": "Sinema 1001 Tv",
+    "logo": "https://1001.sinematv.com.tr/content/logo/SINEMATV-1001-GRI.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571875&extension=m3u8",
+    "category": "Ulusal"
+  },
+  {
+    "name": "Sinema 1002 Tv",
+    "logo": "https://1002.sinematv.com.tr/content/logo/SINEMATV-1002.png",
+    "url": "http://mns4k.xyz:8080/play/live.php?mac=00%3A1A%3A79%3AAB%3A55%3A7F&stream=571873&extension=m3u8",
     "category": "Ulusal"
   }
 ]
